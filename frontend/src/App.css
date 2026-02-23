@@ -1,0 +1,266 @@
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 640px;
+  padding: 2rem;
+}
+
+.container h1 {
+  margin-bottom: 2rem;
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+.subtitle {
+  color: #888;
+  margin: 0 0 2rem;
+  font-size: 0.95rem;
+}
+
+.demo-links {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.demo-link {
+  display: block;
+  padding: 1.25rem 1.5rem;
+  background: #16213e;
+  border-radius: 8px;
+  color: inherit;
+  border: 1px solid #2a2a4a;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.demo-link:hover {
+  background: #1f3460;
+  border-color: #3a4a6a;
+}
+
+.demo-link h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.demo-link p {
+  margin: 0;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.demo-page {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.demo-page h1 {
+  margin-bottom: 0.5rem;
+}
+
+.demo-page .back-link {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  color: #6b9bd1;
+  font-size: 0.9rem;
+}
+
+.demo-page .back-link:hover {
+  text-decoration: underline;
+}
+
+.chat-status-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.chat-status-row .user-count {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.status {
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  display: inline-block;
+}
+
+.status.connected {
+  background: #1a3d2e;
+  color: #7ed891;
+}
+
+.status.disconnected {
+  background: #3d2a1a;
+  color: #e8a066;
+}
+
+.echo-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.echo-form input {
+  flex: 1;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid #333;
+  border-radius: 6px;
+  background: #16213e;
+  color: #eee;
+  font-size: 1rem;
+}
+
+.echo-form input:focus {
+  outline: none;
+  border-color: #4a6aa0;
+}
+
+.echo-form button {
+  padding: 0.6rem 1.2rem;
+  background: #4a6aa0;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.echo-form button:hover {
+  background: #5a7ab0;
+}
+
+.echo-log {
+  background: #0f0f1a;
+  border: 1px solid #2a2a4a;
+  border-radius: 8px;
+  padding: 1rem;
+  min-height: 120px;
+  font-family: 'Consolas', monospace;
+  font-size: 0.9rem;
+  overflow-y: auto;
+}
+
+.echo-log .entry {
+  margin-bottom: 0.5rem;
+}
+
+.echo-log .entry.sent {
+  color: #7ed891;
+}
+
+.echo-log .entry.received {
+  color: #e8a066;
+}
+
+.chat-nickname {
+  margin-bottom: 1rem;
+}
+
+.chat-nickname input {
+  padding: 0.5rem 0.9rem;
+  border: 1px solid #333;
+  border-radius: 6px;
+  background: #16213e;
+  color: #eee;
+  width: 200px;
+  margin-right: 0.5rem;
+}
+
+.chat-nickname button {
+  padding: 0.5rem 1rem;
+  background: #4a6aa0;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.chat-messages {
+  background: #0f0f1a;
+  border: 1px solid #2a2a4a;
+  border-radius: 8px;
+  padding: 1rem;
+  min-height: 200px;
+  max-height: 320px;
+  overflow-y: auto;
+  margin-bottom: 1rem;
+}
+
+.chat-messages .msg {
+  margin-bottom: 0.75rem;
+  padding: 0.5rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.chat-messages .msg.system {
+  color: #888;
+  font-style: italic;
+  text-align: center;
+}
+
+.chat-messages .msg.self {
+  background: #1a3d2e;
+  margin-left: 1rem;
+}
+
+.chat-messages .msg.other {
+  background: #16213e;
+  margin-right: 1rem;
+}
+
+.chat-messages .msg .nickname {
+  font-weight: 600;
+  margin-right: 0.5rem;
+  color: #7ed891;
+}
+
+.chat-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.chat-form input {
+  flex: 1;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid #333;
+  border-radius: 6px;
+  background: #16213e;
+  color: #eee;
+  font-size: 1rem;
+}
+
+.chat-form input:focus {
+  outline: none;
+  border-color: #4a6aa0;
+}
+
+.chat-form button {
+  padding: 0.6rem 1.2rem;
+  background: #4a6aa0;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.chat-form button:hover {
+  background: #5a7ab0;
+}
